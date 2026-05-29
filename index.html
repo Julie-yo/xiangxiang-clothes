@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6fbf8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="香香衣橱" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="description" content="管理衣物、首饰、每日穿搭和使用频率的个人衣橱 App。" />
+    <title>香香衣橱</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" aria-label="香香衣橱 App 原型">
+      <section class="phone">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">香香衣橱</p>
+            <h1 id="screen-title">今天穿搭</h1>
+          </div>
+          <button class="top-action" id="add-entry-button" type="button">
+            录入
+          </button>
+        </header>
+
+        <section id="screen" class="screen" aria-live="polite"></section>
+
+        <nav class="tabbar" aria-label="主导航">
+          <button class="tab is-active" type="button" data-tab="today">今天</button>
+          <button class="tab" type="button" data-tab="closet">衣橱</button>
+          <button class="tab" type="button" data-tab="jewelry">首饰盒</button>
+          <button class="tab" type="button" data-tab="calendar">日历</button>
+          <button class="tab" type="button" data-tab="stats">统计</button>
+        </nav>
+      </section>
+    </main>
+
+    <template id="empty-card-template">
+      <article class="empty-card">
+        <div class="empty-mark">◇</div>
+        <h2></h2>
+        <p></p>
+      </article>
+    </template>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
